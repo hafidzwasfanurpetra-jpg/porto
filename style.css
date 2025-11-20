@@ -1,0 +1,127 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    font-family: "plus jakarta sans", sans-serif;
+}
+
+nav{
+    display: flex;
+    background-color: rgb(4, 35, 170);
+}
+
+nav ul{
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li{
+    display: inline;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+header{
+    display: flex;
+    background-color: rgb(0, 0, 0);
+}
+ 
+header .profile{
+    width: 300px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(7, 14, 18);
+}
+
+header .profile img{
+    width: 100%;
+    height: 100%;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+header .title{
+    width: 100%;
+    background-color: maroon;
+    color: rgb(0, 0, 0)
+}
+
+.title.main, .sub{
+    display: flex;
+    margin-left: 20px;
+}
+
+header .title .main p{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+header .titile .span {
+    color:rgb(0, 0, 0);
+
+}
+
+header .title .sub p{
+    font-size: 15px;
+    font-weight: normal;
+}
+
+section .main{
+    display: flex;
+    flex-direction: column;
+    background-color: beige;
+    width: 100%;
+
+}
+
+section .main{
+    display: flex;
+
+}
+
+section .main .post1 img{
+    width: 40%;
+
+}
+
+section.main .post1 .exp{
+    width:;
+    height:;
+    flex-direction: column;
+}
+
+/*setting content*/
+
+.post1 img{
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    object-position: 10% 50%;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+section.main h1{
+    margin-left: 20px;
+}
+
+footer{
+    width: 100px;
+    height: fit-content;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    position: sticky;
+    bottom: 0;background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+
+
+}
